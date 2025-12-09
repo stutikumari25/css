@@ -1,0 +1,107 @@
+body {
+    background-color: aqua;
+    justify-content: center;
+    text-align: center;
+
+}
+
+nav ul {
+    list-style: none;
+    padding: 20px;
+
+    margin: 20px;
+    gap: 40px;
+}
+
+ul,
+li,
+a {
+    text-decoration: none;
+    color: rgb(32, 155, 2);
+    font-size: 20px;
+    gap: 20px;
+    padding-left: 10px;
+    background-color: rgb(172, 247, 243);
+}
+
+h1 {
+    color: rgb(7, 7, 204);
+}
+
+h2 {
+    color: rgb(238, 62, 9);
+}
+
+p {
+    color: rgb(180, 20, 2);
+}
+
+h3 {
+    color: rgb(206, 4, 155);
+}
+
+.row {
+    display: flex;
+    margin: 10px;
+    padding: 10px;
+    gap: 30px;
+    /* border: 2px solid red; */
+    /* background-color: rgb(55, 117, 170); */
+    height: 330px;
+    width: 600px;
+
+}
+/* .col{
+    display: flex;
+    border: 2px solid red;
+    gap: 30px;
+    padding: 10px;
+    background-color: rgb(13, 125, 223);
+} */
+
+
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+     border: 2px solid rgb(247, 151, 151);
+    background-color: rgb(230, 240, 255);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    height: 315px;
+    width: 300px;
+}
+.table {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    }
+
+   table {
+    border-collapse: collapse;
+    width: 60%;
+}
+
+tr{
+    height: 40px;
+}
+td{
+    color: #cf2828;
+}
+
+@media (max-width: 600px) {
+    .grid-container {
+        grid-template-columns: 1fr; /* 1 column */
+    }
+}
+
+/* #sk{
+    color: blue;
+} */
